@@ -19,10 +19,10 @@ Prebuilt `.apk` packages for the **Netgear Nighthawk X4S R7800** (`ipq806x/gener
 
 ## Installation on R7800 (OpenWrt 25.12.7)
 
-Download directly on the router from the [v25.12.7 release](https://github.com/tpahula/openwrt-r7800-quectel-5g-packages/releases/tag/v25.12.7) and install with `apk add --allow-untrusted` (required because these locally built `.apk` packages are not signed with the official OpenWrt buildbot key; all runtime dependencies are fetched from the official OpenWrt 25.12.7 feeds):
+Download directly on the router from the `packages/` directory at tag [`v25.12.7`](https://github.com/tpahula/openwrt-r7800-quectel-5g-packages/tree/v25.12.7/packages) and install with `apk add --allow-untrusted` (required because these locally built `.apk` packages are not signed with the official OpenWrt buildbot key; all runtime dependencies are fetched from the official OpenWrt 25.12.7 feeds):
 
 ```sh
-BASE_URL="https://github.com/tpahula/openwrt-r7800-quectel-5g-packages/releases/download/v25.12.7"
+BASE_URL="https://raw.githubusercontent.com/tpahula/openwrt-r7800-quectel-5g-packages/v25.12.7/packages"
 cd /tmp
 
 # Core tools + LuCI UI
